@@ -1,0 +1,38 @@
+{
+  "expo": {
+    "name": "GeoReporte",
+    "slug": "georeporte",
+    "version": "1.0.0",
+    "platforms": [
+      "android",
+      "ios"
+    ],
+    "userInterfaceStyle": "light",
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "cameraPermission": "Fotografía la incidencia urbana.",
+          "photosPermission": "Selecciona una evidencia del reporte.",
+          "microphonePermission": false
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Ubica la incidencia al crear el reporte."
+        }
+      ],
+      "expo-sqlite",
+      "expo-font"
+    ],
+    "android": {
+      "permissions": [
+        "CAMERA",
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_NETWORK_STATE"
+      ]
+    }
+  }
+}

@@ -1,0 +1,13 @@
+node_modules/
+.expo/
+.angular/
+www/
+dist/
+.gradle/
+android/
+ios/
+.env*
+!.env.example
+*.log
+*.apk
+*.zip
